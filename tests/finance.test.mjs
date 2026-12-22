@@ -1,0 +1,17 @@
+import assert from 'node:assert/strict';
+import {financial,score,ranking,defaultWeights,validWeights,progress} from '../js/finance.js';
+const p={fixed:50000,variable:1500,quantity:100,markup:30,competitor:2800,custom:''};
+const f=financial(p);
+assert.equal(f.totalPerUnit,2000);assert.equal(f.recommended,2600);assert.equal(f.revenue,260000);assert.equal(f.cost,200000);assert.equal(f.profit,60000);assert.equal(f.difference,-200);assert.ok(Math.abs(f.exact-45.45)<0.01);assert.equal(f.minimum,46);
+assert.equal(financial({...p,quantity:0}).valid,false);
+assert.equal(financial({...p,custom:1500}).exact,null);
+assert.equal(financial({...p,custom:1499}).exact,null);
+assert.equal(financial({...p,fixed:0}).minimum,0);
+assert.equal(financial({...p,fixed:1e308,quantity:1e308}).valid,false);
+const idea={ratings:{demand:9,profit:8,feasibility:8,innovation:8,advantage:8},stages:Array.from({length:7},(_,i)=>({status:i<2?'Completed':'Not Started'}))};
+assert.equal(score(idea,defaultWeights),8.3);
+assert.equal(progress(idea),2/7*100);
+assert.equal(validWeights({...defaultWeights,demand:31}),false);
+assert.equal(score(idea,{...defaultWeights,demand:31}),null);
+const ties=ranking([{...idea,id:'a'},{...idea,id:'b'}],defaultWeights);assert.deepEqual(ties.map(x=>x.rank),[1,1]);
+console.log('Finance tests passed');
