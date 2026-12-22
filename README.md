@@ -4,6 +4,8 @@
 
 LaunchWise is a static web app for comparing product ideas, planning their development, calculating prices, analysing break-even points and selecting distribution channels. The original demonstration concept is **HostelMate Desk**, a foldable, adjustable study workstation for hostel beds and compact rooms. Three additional editable ideas demonstrate the ranking system. All sample prices, costs, and market assumptions are illustrative.
 
+**Repository:** [github.com/Mohammad-Hassam-Makki/launchwise](https://github.com/Mohammad-Hassam-Makki/launchwise) (private).
+
 ## Features
 
 - Idea board: add, view, edit, delete, search, filter and select products.

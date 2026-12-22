@@ -15,7 +15,7 @@
 | HTML, CSS, JavaScript, no backend | Static source files | Local server ran without build |
 | Phone and laptop support | Responsive CSS | Five target widths had no horizontal overflow |
 | Original idea | HostelMate Desk demo data | Visible in app |
-| Repository link | Private GitHub repository | Pending repository creation/push |
+| Repository link | Private [GitHub repository](https://github.com/Mohammad-Hassam-Makki/launchwise) | Created and pushed to `main` |
 | Live link | Student deployment | Pending student action, as requested |
 | README | `README.md` | Created |
 | Two-minute demo video | `DEMO_SCRIPT.md` | Script created; student must record video |
