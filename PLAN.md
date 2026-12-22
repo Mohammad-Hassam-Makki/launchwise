@@ -37,7 +37,8 @@ The assignment PDF requires an idea board with CRUD, weighted ranking, seven dev
 - [x] Check five responsive widths and fix the discovered form and tie-ranking defects. Actual print preview remains pending.
 - [x] Finish README, testing record, demo script, viva guide, submission checklist.
 - [ ] Review files, commit, create and push private GitHub repository.
-- [ ] Create source ZIP and provide delivery report.
+- [x] Create and verify source ZIP with preserved directory paths.
+- [ ] Provide final delivery report after GitHub authentication and push.
 
 ## Testing strategy and acceptance criteria
 
